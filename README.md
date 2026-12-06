@@ -16,6 +16,7 @@
 - [Smart Home & IoT](#smart-home--iot)
 - [Automotive](#automotive)
 - [Utility Plugins](#utility-plugins)
+- [Web Search & Fetch](#web-search--fetch)
 - [Memory & AI](#memory--ai)
 - [Security & Governance](#security--governance)
 - [Multi-Agent & Coordination](#multi-agent--coordination)
@@ -171,6 +172,17 @@ Enhance the gateway experience with quality-of-life improvements.
 - [manager](https://github.com/ClariSortAi/openclaw-manager-plugin) - Intelligent installation, configuration, and management for OpenClaw instances. By [@ClariSortAi](https://github.com/ClariSortAi). `openclaw plugins install https://github.com/ClariSortAi/openclaw-manager-plugin.git`
 - [2do](https://github.com/chuckiefan/moltbot-plugin-2do) - 2Do task app integration — send tasks via natural language to 2Do's Email-to-Task feature. By [@chuckiefan](https://github.com/chuckiefan). `openclaw plugins install https://github.com/chuckiefan/moltbot-plugin-2do.git`
 - [clawcollect](https://github.com/ruan11223344/clawcollect) - Hosted form collection bridge — open a form from chat, share a public link, check response progress, and summarize results. Supports managed and self-hosted (Cloudflare Workers + D1) backends. By [@ruan11223344](https://github.com/ruan11223344). `openclaw plugins install @clawcollect/clawcollect`
+
+</details>
+
+<details open>
+<summary><h2 style="display:inline">Web Search & Fetch</h2></summary>
+
+Providers for OpenClaw's built-in web_search and web_fetch tools.
+
+- [openclaw-autom](https://github.com/automdev/openclaw-autom) - Autom as a web_search provider: Google, Bing, Brave and DuckDuckGo results. By [@automdev](https://github.com/automdev). `openclaw plugins install @autom/openclaw-autom`
+- [openclaw-capturekit](https://github.com/capturekitdev/openclaw-capturekit) - CaptureKit as a web_fetch provider (pages rendered in a browser, returned as Markdown) plus a screenshot tool. By [@capturekitdev](https://github.com/capturekitdev). `openclaw plugins install @capturekit/openclaw-capturekit`
+- [openclaw-piloterr](https://github.com/piloterr/openclaw-piloterr) - Piloterr as web_search and web_fetch providers, plus piloterr_search and piloterr_scrape tools. By [@piloterr](https://github.com/piloterr). `openclaw plugins install @piloterr/openclaw-piloterr`
 
 </details>
 
