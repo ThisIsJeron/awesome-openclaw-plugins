@@ -209,6 +209,7 @@ Run distributed agents and coordinate across instances.
 
 Monitor, debug, and manage your OpenClaw instances.
 
+- [Work Address agent tracker](https://github.com/work-address/dashboard/tree/main/packages/agent-tracker-openclaw) - Records supported server-side run events for one configured client project and queues them for upload. By [@work-address](https://github.com/work-address). `openclaw plugins install @work-address/agent-tracker-openclaw`
 - [observatory](https://github.com/ThisIsJeron/openclaw-observatory) - Self-hosted observability dashboard — monitor sessions, context windows, costs, and failures across multiple gateways. By [@ThisIsJeron](https://github.com/ThisIsJeron). `openclaw plugins install @thisisjeron/openclaw-observatory`
 - [Manifest](https://github.com/mnfst/manifest) - Real-time cost observability for OpenClaw agents — track tokens, costs, messages, and model usage. Self-hosted, local-first, supports 28+ LLM models. Website: [manifest.build](https://manifest.build). By [@mnfst](https://github.com/mnfst). `openclaw plugins install manifest`
 - [opik-openclaw](https://github.com/comet-ml/opik-openclaw) - OpenClaw plugin that exports agent traces to Opik with LLM/tool/sub-agent spans plus usage and cost metadata. By [@comet-ml](https://github.com/comet-ml). `openclaw plugins install @opik/opik-openclaw`
