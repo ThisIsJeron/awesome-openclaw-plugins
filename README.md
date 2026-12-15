@@ -136,6 +136,7 @@ Add new messaging platforms to OpenClaw.
 - [wechat](https://github.com/magicwang1111/openclaw-wechat-plugin) - WeChat messaging integration. By [@magicwang1111](https://github.com/magicwang1111). `openclaw plugins install https://github.com/magicwang1111/openclaw-wechat-plugin.git`
 - [clawdtalk](https://github.com/team-telnyx/clawdtalk-client) - Phone calling and SMS for OpenClaw via Telnyx. Make and receive phone calls and SMS messages from your AI agent with full calendar, Jira, and web search integration. By [@team-telnyx](https://github.com/team-telnyx). `openclaw plugins install @team-telnyx/clawdtalk`
 - [eclaw](https://github.com/HankHuang0516/openclaw-channel-eclaw) - E-Claw AI live wallpaper chat — connect your bot to animated Android wallpaper characters (lobsters, pigs). By [@HankHuang0516](https://github.com/HankHuang0516). `openclaw plugins install @eclaw/openclaw-channel`
+- [bluechatbox](https://github.com/bluechatbox/openclaw-bluechatbox) - Chat with your agent from the BlueChatBox app (iPhone, Android, Mac, web), with one chat per topic, group chats and optional end-to-end encryption. By [@bluechatbox](https://github.com/bluechatbox). `openclaw plugins install @bluechatbox/openclaw-bluechatbox`
 
 </details>
 
